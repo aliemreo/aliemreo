@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Building FinGuard-KKB, an LLM-backed guard tool, and a personal wiki on drift research",
-  "detail": "Python fell from 100% to 69% of his code in 30 days as TypeScript work entered; 84 contributions in the last 7 days versus 44.5 per week before."
+  "headline": "Building FinGuard-KKB, an LLM-backed guard tool, and a personal wiki",
+  "detail": "85 contributions in the last 7 days, up from a 44/week average over the prior four weeks; TypeScript now 31% of 30-day work."
  },
- "insight_date": "2026-11-29",
+ "insight_date": "2026-11-30",
  "hours_last_30d": [
   0,
   0,
@@ -36,18 +36,13 @@
   "at": "2026-11-15T14:49:18Z"
  },
  "repos_touched_30d": 3,
- "contributions_12w": 297,
+ "contributions_12w": 296,
  "prs_and_reviews_12w": 4,
  "language_share_12w_pct": {
   "Python": 55,
   "TypeScript": 45
  },
  "weeks": [
-  {
-   "start": "2026-09-07",
-   "total": 1,
-   "language": null
-  },
   {
    "start": "2026-09-14",
    "total": 3,
@@ -102,10 +97,15 @@
    "start": "2026-11-23",
    "total": 85,
    "language": null
+  },
+  {
+   "start": "2026-11-30",
+   "total": 0,
+   "language": null
   }
  ],
  "last_7_days": 85,
- "avg_per_week_prior_4": 44.5,
+ "avg_per_week_prior_4": 44.0,
  "current_streak_days": 2,
  "top_repos_7d": [],
  "top_repos_30d": [
@@ -134,7 +134,7 @@
  "totals_12w": {
   "totalCommitContributions": 286,
   "totalPullRequestContributions": 2,
-  "totalIssueContributions": 1,
+  "totalIssueContributions": 0,
   "totalPullRequestReviewContributions": 2,
   "restrictedContributionsCount": 0
  },
