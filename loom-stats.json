@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Building FinGuard-KKB, an LLM-backed guard tool, and a personal wiki",
-  "detail": "85 contributions in the last 7 days, up from a 44/week average over the prior four weeks; TypeScript now 31% of 30-day work."
+  "headline": "Ali is mostly working in g1-throwing this week.",
+  "detail": "73 contributions in the last 7 days, 54% above his recent weekly average."
  },
- "insight_date": "2026-11-30",
+ "insight_date": "2026-12-01",
  "hours_last_30d": [
   0,
   0,
@@ -28,19 +28,19 @@
   0,
   6,
   0,
-  0
+  4
  ],
  "last_commit": {
-  "repo": "FinGuard-KKB",
-  "message": "Modify default LLM endpoint description",
-  "at": "2026-11-15T14:49:18Z"
+  "repo": "g1-throwing",
+  "message": "Delete “Untitled1_ipynb”的副本.ipynb",
+  "at": "2026-11-30T20:53:52Z"
  },
- "repos_touched_30d": 3,
- "contributions_12w": 296,
+ "repos_touched_30d": 4,
+ "contributions_12w": 300,
  "prs_and_reviews_12w": 4,
  "language_share_12w_pct": {
-  "Python": 55,
-  "TypeScript": 45
+  "Python": 62,
+  "TypeScript": 38
  },
  "weeks": [
   {
@@ -100,14 +100,19 @@
   },
   {
    "start": "2026-11-30",
-   "total": 0,
-   "language": null
+   "total": 4,
+   "language": "Python"
   }
  ],
- "last_7_days": 85,
- "avg_per_week_prior_4": 44.0,
- "current_streak_days": 2,
- "top_repos_7d": [],
+ "last_7_days": 73,
+ "avg_per_week_prior_4": 47.5,
+ "current_streak_days": 3,
+ "top_repos_7d": [
+  [
+   "g1-throwing",
+   4
+  ]
+ ],
  "top_repos_30d": [
   [
    "aliemreo",
@@ -118,27 +123,31 @@
    4
   ],
   [
-   "FinGuard-KKB",
-   3
+   "g1-throwing",
+   4
   ]
  ],
  "languages_last_30d_pct": {
-  "Python": 69,
-  "TypeScript": 31
+  "Python": 76,
+  "TypeScript": 24
  },
  "languages_prior_30d_pct": {
   "Python": 100
  },
- "commits_between_22_and_05_pct": 0,
+ "commits_between_22_and_05_pct": 24,
  "busiest_weekday": "Sunday",
  "totals_12w": {
-  "totalCommitContributions": 286,
+  "totalCommitContributions": 290,
   "totalPullRequestContributions": 2,
   "totalIssueContributions": 0,
   "totalPullRequestReviewContributions": 2,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "g1-throwing: Delete “Untitled1_ipynb”的副本.ipynb",
+  "g1-throwing: Add files via upload",
+  "g1-throwing: Add files via upload",
+  "g1-throwing: Add details.md documentation file",
   "FinGuard-KKB: Modify default LLM endpoint description",
   "FinGuard-KKB: Update .env.example",
   "aliemre-wiki: content: describe the thesis as it is (anomaly detection under drift)…",
