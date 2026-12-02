@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is mostly working in g1-throwing this week.",
-  "detail": "73 contributions in the last 7 days, 54% above his recent weekly average."
+  "headline": "Building a FinGuard LLM config and a loom workflow for scheduled runs",
+  "detail": "Python fell from 100% to 76% of his code in 30 days as TypeScript work entered, with 50 contributions in the last 7 days."
  },
- "insight_date": "2026-12-01",
+ "insight_date": "2026-12-02",
  "hours_last_30d": [
   0,
   0,
@@ -104,9 +104,9 @@
    "language": "Python"
   }
  ],
- "last_7_days": 73,
- "avg_per_week_prior_4": 47.5,
- "current_streak_days": 3,
+ "last_7_days": 50,
+ "avg_per_week_prior_4": 53.2,
+ "current_streak_days": 0,
  "top_repos_7d": [
   [
    "g1-throwing",
