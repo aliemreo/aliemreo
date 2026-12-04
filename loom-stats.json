@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is mostly working in g1-throwing this week.",
-  "detail": "6 contributions in the last 7 days, 91% below his recent weekly average."
+  "headline": "Writing up anomaly detection under drift while wiring an LLM endpoint for FinGuard-KKB",
+  "detail": "Python fell from 100% to 64% of his code in 30 days as TypeScript work entered the mix; 36% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-03",
+ "insight_date": "2026-12-04",
  "hours_last_30d": [
   0,
   0,
@@ -26,7 +26,7 @@
   0,
   0,
   0,
-  6,
+  0,
   0,
   4
  ],
@@ -105,7 +105,7 @@
   }
  ],
  "last_7_days": 6,
- "avg_per_week_prior_4": 63.2,
+ "avg_per_week_prior_4": 61.8,
  "current_streak_days": 0,
  "top_repos_7d": [
   [
@@ -134,7 +134,7 @@
  "languages_prior_30d_pct": {
   "Python": 100
  },
- "commits_between_22_and_05_pct": 24,
+ "commits_between_22_and_05_pct": 36,
  "busiest_weekday": "Sunday",
  "totals_12w": {
   "totalCommitContributions": 290,
@@ -154,12 +154,6 @@
   "FinGuard-KKB: Fix LLM API configuration, restructure repository, rewrite README",
   "aliemre-wiki: content: reading list adds GRADE, WebGuard, ToolRL and BLoB",
   "aliemre-wiki: design: tab icon is the owner's photo",
-  "aliemre-wiki: content: research-first framing for PhD/MSc applications",
-  "aliemreo: Rename loom.py to loom/loom.py",
-  "aliemreo: Add loom workflow for scheduled and manual runs",
-  "aliemreo: ui enhancement V2.0",
-  "aliemreo: ui enhancement",
-  "aliemreo: initial commit",
-  "aliemreo: Initial commit"
+  "aliemre-wiki: content: research-first framing for PhD/MSc applications"
  ]
 }
