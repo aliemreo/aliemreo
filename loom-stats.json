@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Writing up anomaly detection under drift while wiring an LLM endpoint for FinGuard-KKB",
-  "detail": "Python fell from 100% to 64% of his code in 30 days as TypeScript work entered the mix; 36% of commits land between 22:00 and 05:00."
+  "headline": "Ali is mostly working in g1-throwing this week.",
+  "detail": "5 contributions in the last 7 days, 92% below his recent weekly average."
  },
- "insight_date": "2026-12-04",
+ "insight_date": "2026-12-05",
  "hours_last_30d": [
   0,
   0,
@@ -104,8 +104,8 @@
    "language": "Python"
   }
  ],
- "last_7_days": 6,
- "avg_per_week_prior_4": 61.8,
+ "last_7_days": 5,
+ "avg_per_week_prior_4": 59.8,
  "current_streak_days": 0,
  "top_repos_7d": [
   [
