@@ -1,9 +1,9 @@
 {
  "insight": {
   "headline": "Ali is mostly working in g1-throwing this week.",
-  "detail": "5 contributions in the last 7 days, 92% below his recent weekly average."
+  "detail": "4 contributions in the last 7 days, 93% below his recent weekly average."
  },
- "insight_date": "2026-12-05",
+ "insight_date": "2026-12-06",
  "hours_last_30d": [
   0,
   0,
@@ -104,8 +104,8 @@
    "language": "Python"
   }
  ],
- "last_7_days": 5,
- "avg_per_week_prior_4": 59.8,
+ "last_7_days": 4,
+ "avg_per_week_prior_4": 60.0,
  "current_streak_days": 0,
  "top_repos_7d": [
   [
