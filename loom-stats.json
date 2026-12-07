@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is mostly working in g1-throwing this week.",
-  "detail": "4 contributions in the last 7 days, 93% below his recent weekly average."
+  "headline": "Writing up anomaly detection under drift and wiring an LLM endpoint for FinGuard",
+  "detail": "Python fell from 100% to 64% of his code in 30 days as TypeScript work appeared; 36% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-06",
+ "insight_date": "2026-12-07",
  "hours_last_30d": [
   0,
   0,
@@ -36,18 +36,13 @@
   "at": "2026-11-30T20:53:52Z"
  },
  "repos_touched_30d": 3,
- "contributions_12w": 300,
+ "contributions_12w": 297,
  "prs_and_reviews_12w": 4,
  "language_share_12w_pct": {
-  "Python": 62,
-  "TypeScript": 38
+  "Python": 67,
+  "TypeScript": 33
  },
  "weeks": [
-  {
-   "start": "2026-09-14",
-   "total": 3,
-   "language": "TypeScript"
-  },
   {
    "start": "2026-09-21",
    "total": 4,
@@ -102,17 +97,17 @@
    "start": "2026-11-30",
    "total": 4,
    "language": "Python"
+  },
+  {
+   "start": "2026-12-07",
+   "total": 0,
+   "language": null
   }
  ],
- "last_7_days": 4,
- "avg_per_week_prior_4": 60.0,
+ "last_7_days": 0,
+ "avg_per_week_prior_4": 60.8,
  "current_streak_days": 0,
- "top_repos_7d": [
-  [
-   "g1-throwing",
-   4
-  ]
- ],
+ "top_repos_7d": [],
  "top_repos_30d": [
   [
    "aliemre-wiki",
@@ -137,7 +132,7 @@
  "commits_between_22_and_05_pct": 36,
  "busiest_weekday": "Sunday",
  "totals_12w": {
-  "totalCommitContributions": 290,
+  "totalCommitContributions": 288,
   "totalPullRequestContributions": 2,
   "totalIssueContributions": 0,
   "totalPullRequestReviewContributions": 2,
