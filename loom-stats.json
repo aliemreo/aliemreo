@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Building a drift-aware anomaly detection thesis site and a FinGuard LLM tool",
-  "detail": "Python fell from 100% to 64% of his code in 30 days as TypeScript work on the wiki grew to 36%."
+  "headline": "A quiet week on GitHub.",
+  "detail": "0 contributions in the last 7 days, 100% below his recent weekly average."
  },
- "insight_date": "2026-12-08",
+ "insight_date": "2026-12-09",
  "hours_last_30d": [
   0,
   0,
@@ -105,7 +105,7 @@
   }
  ],
  "last_7_days": 0,
- "avg_per_week_prior_4": 59.0,
+ "avg_per_week_prior_4": 56.5,
  "current_streak_days": 0,
  "top_repos_7d": [],
  "top_repos_30d": [
