@@ -1,13 +1,13 @@
 {
  "insight": {
-  "headline": "A quiet week on GitHub.",
-  "detail": "0 contributions in the last 7 days, 100% below his recent weekly average."
+  "headline": "Fine-tuning opponent models for kursu and adding a chat check plus demo UI",
+  "detail": "Python share fell from 100% to 69% over 30 days as TypeScript entered, and 46% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-09",
+ "insight_date": "2026-12-10",
  "hours_last_30d": [
   0,
-  0,
-  0,
+  1,
+  1,
   0,
   0,
   0,
@@ -31,16 +31,16 @@
   4
  ],
  "last_commit": {
-  "repo": "g1-throwing",
-  "message": "Delete “Untitled1_ipynb”的副本.ipynb",
-  "at": "2026-11-30T20:53:52Z"
+  "repo": "kursu",
+  "message": "finetune: add v3-v5 iterations, chat check and demo UI (#27)",
+  "at": "2026-12-09T23:52:51Z"
  },
- "repos_touched_30d": 3,
- "contributions_12w": 297,
- "prs_and_reviews_12w": 4,
+ "repos_touched_30d": 4,
+ "contributions_12w": 304,
+ "prs_and_reviews_12w": 7,
  "language_share_12w_pct": {
-  "Python": 67,
-  "TypeScript": 33
+  "Python": 69,
+  "TypeScript": 31
  },
  "weeks": [
   {
@@ -100,14 +100,19 @@
   },
   {
    "start": "2026-12-07",
-   "total": 0,
-   "language": null
+   "total": 7,
+   "language": "Python"
   }
  ],
- "last_7_days": 0,
- "avg_per_week_prior_4": 56.5,
- "current_streak_days": 0,
- "top_repos_7d": [],
+ "last_7_days": 7,
+ "avg_per_week_prior_4": 55.8,
+ "current_streak_days": 1,
+ "top_repos_7d": [
+  [
+   "kursu",
+   2
+  ]
+ ],
  "top_repos_30d": [
   [
    "aliemre-wiki",
@@ -123,22 +128,24 @@
   ]
  ],
  "languages_last_30d_pct": {
-  "Python": 64,
-  "TypeScript": 36
+  "Python": 69,
+  "TypeScript": 31
  },
  "languages_prior_30d_pct": {
   "Python": 100
  },
- "commits_between_22_and_05_pct": 36,
+ "commits_between_22_and_05_pct": 46,
  "busiest_weekday": "Sunday",
  "totals_12w": {
-  "totalCommitContributions": 288,
-  "totalPullRequestContributions": 2,
-  "totalIssueContributions": 0,
-  "totalPullRequestReviewContributions": 2,
+  "totalCommitContributions": 290,
+  "totalPullRequestContributions": 4,
+  "totalIssueContributions": 2,
+  "totalPullRequestReviewContributions": 3,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: finetune: add v3-v5 iterations, chat check and demo UI (#27)",
+  "kursu: finetune: add opponent fine-tuning baseline and ADR 0008 (#25)",
   "g1-throwing: Delete “Untitled1_ipynb”的副本.ipynb",
   "g1-throwing: Add files via upload",
   "g1-throwing: Add files via upload",
