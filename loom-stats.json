@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Fine-tuning an opponent model for kursu, adding v3-v5 iterations and a demo UI",
-  "detail": "Python dropped from 100% to 69% of his code in 30 days as TypeScript took 31%, with 7 commits in the last week."
+  "headline": "Fine-tuning chat model iterations and building a demo UI for kursu",
+  "detail": "Python dropped to 69% of his code as TypeScript rose to 31%, up from 100% Python the prior month."
  },
- "insight_date": "2026-12-11",
+ "insight_date": "2026-12-12",
  "hours_last_30d": [
   0,
   1,
@@ -106,7 +106,7 @@
  ],
  "last_7_days": 7,
  "avg_per_week_prior_4": 55.8,
- "current_streak_days": 1,
+ "current_streak_days": 0,
  "top_repos_7d": [
   [
    "kursu",
