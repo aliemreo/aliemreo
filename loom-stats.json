@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Fine-tuning chat model iterations and building a demo UI for kursu",
-  "detail": "Python dropped to 69% of his code as TypeScript rose to 31%, up from 100% Python the prior month."
+  "headline": "Fine-tuning a v8 opponent model and wiring it to an OpenAI-compatible server",
+  "detail": "Python is 71% of his last-30-day work, up from 100% prior month as TypeScript entered at 29%; 43% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-12",
+ "insight_date": "2026-12-13",
  "hours_last_30d": [
   0,
   1,
@@ -36,8 +36,8 @@
   "at": "2026-12-12T12:10:12Z"
  },
  "repos_touched_30d": 4,
- "contributions_12w": 307,
- "prs_and_reviews_12w": 9,
+ "contributions_12w": 309,
+ "prs_and_reviews_12w": 11,
  "language_share_12w_pct": {
   "Python": 70,
   "TypeScript": 30
@@ -100,12 +100,12 @@
   },
   {
    "start": "2026-12-07",
-   "total": 10,
+   "total": 12,
    "language": "Python"
   }
  ],
- "last_7_days": 10,
- "avg_per_week_prior_4": 55.8,
+ "last_7_days": 12,
+ "avg_per_week_prior_4": 51.8,
  "current_streak_days": 1,
  "top_repos_7d": [
   [
@@ -140,7 +140,7 @@
   "totalCommitContributions": 291,
   "totalPullRequestContributions": 5,
   "totalIssueContributions": 2,
-  "totalPullRequestReviewContributions": 4,
+  "totalPullRequestReviewContributions": 6,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
