@@ -21,7 +21,7 @@
   0,
   0,
   1,
-  0,
+  1,
   7,
   0,
   0,
@@ -32,15 +32,15 @@
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-4.3: v8 opponent on an OpenAI-compatible server, streamed replies…",
-  "at": "2026-12-12T12:10:12Z"
+  "message": "WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
+  "at": "2026-12-13T13:14:16Z"
  },
  "repos_touched_30d": 4,
- "contributions_12w": 309,
- "prs_and_reviews_12w": 11,
+ "contributions_12w": 314,
+ "prs_and_reviews_12w": 13,
  "language_share_12w_pct": {
-  "Python": 70,
-  "TypeScript": 30
+  "Python": 71,
+  "TypeScript": 29
  },
  "weeks": [
   {
@@ -100,17 +100,17 @@
   },
   {
    "start": "2026-12-07",
-   "total": 12,
+   "total": 17,
    "language": "Python"
   }
  ],
- "last_7_days": 12,
+ "last_7_days": 17,
  "avg_per_week_prior_4": 51.8,
- "current_streak_days": 1,
+ "current_streak_days": 2,
  "top_repos_7d": [
   [
    "kursu",
-   3
+   4
   ]
  ],
  "top_repos_30d": [
@@ -119,31 +119,32 @@
    4
   ],
   [
-   "g1-throwing",
+   "kursu",
    4
   ],
   [
-   "kursu",
-   3
+   "g1-throwing",
+   4
   ]
  ],
  "languages_last_30d_pct": {
-  "Python": 71,
-  "TypeScript": 29
+  "Python": 73,
+  "TypeScript": 27
  },
  "languages_prior_30d_pct": {
   "Python": 100
  },
- "commits_between_22_and_05_pct": 43,
+ "commits_between_22_and_05_pct": 40,
  "busiest_weekday": "Sunday",
  "totals_12w": {
-  "totalCommitContributions": 291,
-  "totalPullRequestContributions": 5,
-  "totalIssueContributions": 2,
-  "totalPullRequestReviewContributions": 6,
+  "totalCommitContributions": 293,
+  "totalPullRequestContributions": 6,
+  "totalIssueContributions": 3,
+  "totalPullRequestReviewContributions": 7,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
   "kursu: WBS-4.3: v8 opponent on an OpenAI-compatible server, streamed replies…",
   "kursu: finetune: add v3-v5 iterations, chat check and demo UI (#27)",
   "kursu: finetune: add opponent fine-tuning baseline and ADR 0008 (#25)",
