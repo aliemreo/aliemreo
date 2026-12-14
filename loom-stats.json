@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Fine-tuning a v8 opponent model and wiring it to an OpenAI-compatible server",
-  "detail": "Python is 71% of his last-30-day work, up from 100% prior month as TypeScript entered at 29%; 43% of commits land between 22:00 and 05:00."
+  "headline": "Builds a study room that answers with citations and a fine-tuned chat opponent.",
+  "detail": "Python is 73% of his last-30-day code, down from 100% the month before, with TypeScript now at 27%."
  },
- "insight_date": "2026-12-13",
+ "insight_date": "2026-12-14",
  "hours_last_30d": [
   0,
   1,
@@ -36,18 +36,13 @@
   "at": "2026-12-13T13:14:16Z"
  },
  "repos_touched_30d": 4,
- "contributions_12w": 314,
+ "contributions_12w": 310,
  "prs_and_reviews_12w": 13,
  "language_share_12w_pct": {
-  "Python": 71,
-  "TypeScript": 29
+  "Python": 83,
+  "TypeScript": 17
  },
  "weeks": [
-  {
-   "start": "2026-09-21",
-   "total": 4,
-   "language": "TypeScript"
-  },
   {
    "start": "2026-09-28",
    "total": 0,
@@ -102,6 +97,11 @@
    "start": "2026-12-07",
    "total": 17,
    "language": "Python"
+  },
+  {
+   "start": "2026-12-14",
+   "total": 0,
+   "language": null
   }
  ],
  "last_7_days": 17,
@@ -115,15 +115,15 @@
  ],
  "top_repos_30d": [
   [
-   "aliemre-wiki",
-   4
-  ],
-  [
    "kursu",
    4
   ],
   [
    "g1-throwing",
+   4
+  ],
+  [
+   "aliemre-wiki",
    4
   ]
  ],
@@ -137,7 +137,7 @@
  "commits_between_22_and_05_pct": 40,
  "busiest_weekday": "Sunday",
  "totals_12w": {
-  "totalCommitContributions": 293,
+  "totalCommitContributions": 289,
   "totalPullRequestContributions": 6,
   "totalIssueContributions": 3,
   "totalPullRequestReviewContributions": 7,
