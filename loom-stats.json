@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Builds a study room that answers with citations and a fine-tuned chat opponent.",
-  "detail": "Python is 73% of his last-30-day code, down from 100% the month before, with TypeScript now at 27%."
+  "headline": "Ali is mostly working in kursu this week.",
+  "detail": "17 contributions in the last 7 days, 67% below his recent weekly average."
  },
- "insight_date": "2026-12-14",
+ "insight_date": "2026-12-15",
  "hours_last_30d": [
   0,
   1,
@@ -35,7 +35,7 @@
   "message": "WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
   "at": "2026-12-13T13:14:16Z"
  },
- "repos_touched_30d": 4,
+ "repos_touched_30d": 2,
  "contributions_12w": 310,
  "prs_and_reviews_12w": 13,
  "language_share_12w_pct": {
@@ -106,7 +106,7 @@
  ],
  "last_7_days": 17,
  "avg_per_week_prior_4": 51.8,
- "current_streak_days": 2,
+ "current_streak_days": 0,
  "top_repos_7d": [
   [
    "kursu",
@@ -121,18 +121,14 @@
   [
    "g1-throwing",
    4
-  ],
-  [
-   "aliemre-wiki",
-   4
   ]
  ],
  "languages_last_30d_pct": {
-  "Python": 73,
-  "TypeScript": 27
+  "Python": 100
  },
  "languages_prior_30d_pct": {
-  "Python": 100
+  "Python": 75,
+  "TypeScript": 25
  },
  "commits_between_22_and_05_pct": 40,
  "busiest_weekday": "Sunday",
