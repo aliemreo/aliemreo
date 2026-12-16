@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is mostly working in kursu this week.",
-  "detail": "17 contributions in the last 7 days, 67% below his recent weekly average."
+  "headline": "Ali is building a ParlaMint study room with cited answers and a fine-tuned chat opponent.",
+  "detail": "Python is 100% of his last-30-day code, up from 73%, and 75% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-15",
+ "insight_date": "2026-12-16",
  "hours_last_30d": [
   0,
   1,
@@ -22,7 +22,7 @@
   0,
   1,
   1,
-  7,
+  0,
   0,
   0,
   0,
@@ -36,8 +36,8 @@
   "at": "2026-12-13T13:14:16Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 310,
- "prs_and_reviews_12w": 13,
+ "contributions_12w": 313,
+ "prs_and_reviews_12w": 16,
  "language_share_12w_pct": {
   "Python": 83,
   "TypeScript": 17
@@ -100,13 +100,13 @@
   },
   {
    "start": "2026-12-14",
-   "total": 0,
+   "total": 3,
    "language": null
   }
  ],
- "last_7_days": 17,
- "avg_per_week_prior_4": 51.8,
- "current_streak_days": 0,
+ "last_7_days": 20,
+ "avg_per_week_prior_4": 50.2,
+ "current_streak_days": 2,
  "top_repos_7d": [
   [
    "kursu",
@@ -127,16 +127,16 @@
   "Python": 100
  },
  "languages_prior_30d_pct": {
-  "Python": 75,
-  "TypeScript": 25
+  "Python": 73,
+  "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 40,
- "busiest_weekday": "Sunday",
+ "commits_between_22_and_05_pct": 75,
+ "busiest_weekday": "Monday",
  "totals_12w": {
   "totalCommitContributions": 289,
   "totalPullRequestContributions": 6,
   "totalIssueContributions": 3,
-  "totalPullRequestReviewContributions": 7,
+  "totalPullRequestReviewContributions": 10,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
@@ -147,13 +147,6 @@
   "g1-throwing: Delete “Untitled1_ipynb”的副本.ipynb",
   "g1-throwing: Add files via upload",
   "g1-throwing: Add files via upload",
-  "g1-throwing: Add details.md documentation file",
-  "FinGuard-KKB: Modify default LLM endpoint description",
-  "FinGuard-KKB: Update .env.example",
-  "aliemre-wiki: content: describe the thesis as it is (anomaly detection under drift)…",
-  "FinGuard-KKB: Fix LLM API configuration, restructure repository, rewrite README",
-  "aliemre-wiki: content: reading list adds GRADE, WebGuard, ToolRL and BLoB",
-  "aliemre-wiki: design: tab icon is the owner's photo",
-  "aliemre-wiki: content: research-first framing for PhD/MSc applications"
+  "g1-throwing: Add details.md documentation file"
  ]
 }
