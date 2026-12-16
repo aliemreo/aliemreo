@@ -1,11 +1,11 @@
 {
  "insight": {
-  "headline": "Ali is building a ParlaMint study room with cited answers and a fine-tuned chat opponent.",
-  "detail": "Python is 100% of his last-30-day code, up from 73%, and 75% of commits land between 22:00 and 05:00."
+  "headline": "Fine-tuning a debate opponent model and wiring it to a streamed chat server",
+  "detail": "All 30-day commits are Python now, up from 73% Python and 27% TypeScript the month before; 78% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-16",
+ "insight_date": "2026-12-17",
  "hours_last_30d": [
-  0,
+  1,
   1,
   1,
   0,
@@ -32,8 +32,8 @@
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
-  "at": "2026-12-13T13:14:16Z"
+  "message": "WBS-4.3: opponent gets the motion and its side, and its side is check…",
+  "at": "2026-12-16T21:17:35Z"
  },
  "repos_touched_30d": 2,
  "contributions_12w": 313,
@@ -104,13 +104,13 @@
    "language": null
   }
  ],
- "last_7_days": 20,
- "avg_per_week_prior_4": 50.2,
+ "last_7_days": 13,
+ "avg_per_week_prior_4": 47.0,
  "current_streak_days": 2,
  "top_repos_7d": [
   [
    "kursu",
-   4
+   2
   ]
  ],
  "top_repos_30d": [
@@ -130,7 +130,7 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 75,
+ "commits_between_22_and_05_pct": 78,
  "busiest_weekday": "Monday",
  "totals_12w": {
   "totalCommitContributions": 289,
@@ -140,6 +140,7 @@
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-4.3: opponent gets the motion and its side, and its side is check…",
   "kursu: WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
   "kursu: WBS-4.3: v8 opponent on an OpenAI-compatible server, streamed replies…",
   "kursu: finetune: add v3-v5 iterations, chat check and demo UI (#27)",
