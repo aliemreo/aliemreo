@@ -18,7 +18,7 @@
   0,
   0,
   0,
-  0,
+  1,
   0,
   1,
   1,
@@ -32,15 +32,15 @@
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-4.3: opponent gets the motion and its side, and its side is check…",
-  "at": "2026-12-16T21:17:35Z"
+  "message": "WBS-5.2: 3D debate stage and the site's new design language (#58)",
+  "at": "2026-12-17T10:45:10Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 315,
- "prs_and_reviews_12w": 17,
+ "contributions_12w": 317,
+ "prs_and_reviews_12w": 18,
  "language_share_12w_pct": {
-  "Python": 84,
-  "TypeScript": 16
+  "Python": 85,
+  "TypeScript": 15
  },
  "weeks": [
   {
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-14",
-   "total": 5,
+   "total": 7,
    "language": "Python"
   }
  ],
- "last_7_days": 15,
+ "last_7_days": 17,
  "avg_per_week_prior_4": 47.0,
  "current_streak_days": 3,
  "top_repos_7d": [
   [
    "kursu",
-   3
+   4
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   5
+   6
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 78,
- "busiest_weekday": "Monday",
+ "commits_between_22_and_05_pct": 70,
+ "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 290,
-  "totalPullRequestContributions": 7,
+  "totalCommitContributions": 291,
+  "totalPullRequestContributions": 8,
   "totalIssueContributions": 3,
   "totalPullRequestReviewContributions": 10,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-5.2: 3D debate stage and the site's new design language (#58)",
   "kursu: WBS-4.3: opponent gets the motion and its side, and its side is check…",
   "kursu: WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
   "kursu: WBS-4.3: v8 opponent on an OpenAI-compatible server, streamed replies…",
