@@ -36,11 +36,11 @@
   "at": "2026-12-16T21:17:35Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 313,
- "prs_and_reviews_12w": 16,
+ "contributions_12w": 315,
+ "prs_and_reviews_12w": 17,
  "language_share_12w_pct": {
-  "Python": 83,
-  "TypeScript": 17
+  "Python": 84,
+  "TypeScript": 16
  },
  "weeks": [
   {
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-14",
-   "total": 3,
-   "language": null
+   "total": 5,
+   "language": "Python"
   }
  ],
- "last_7_days": 13,
+ "last_7_days": 15,
  "avg_per_week_prior_4": 47.0,
- "current_streak_days": 2,
+ "current_streak_days": 3,
  "top_repos_7d": [
   [
    "kursu",
-   2
+   3
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   4
+   5
   ],
   [
    "g1-throwing",
@@ -133,8 +133,8 @@
  "commits_between_22_and_05_pct": 78,
  "busiest_weekday": "Monday",
  "totals_12w": {
-  "totalCommitContributions": 289,
-  "totalPullRequestContributions": 6,
+  "totalCommitContributions": 290,
+  "totalPullRequestContributions": 7,
   "totalIssueContributions": 3,
   "totalPullRequestReviewContributions": 10,
   "restrictedContributionsCount": 0
