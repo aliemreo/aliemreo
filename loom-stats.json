@@ -22,7 +22,7 @@
   0,
   1,
   1,
-  0,
+  1,
   0,
   0,
   0,
@@ -32,12 +32,12 @@
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-5.2: 3D debate stage and the site's new design language (#58)",
-  "at": "2026-12-17T10:45:10Z"
+  "message": "WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
+  "at": "2026-12-19T14:58:31Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 318,
- "prs_and_reviews_12w": 19,
+ "contributions_12w": 321,
+ "prs_and_reviews_12w": 20,
  "language_share_12w_pct": {
   "Python": 85,
   "TypeScript": 15
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-14",
-   "total": 8,
+   "total": 11,
    "language": "Python"
   }
  ],
- "last_7_days": 14,
+ "last_7_days": 17,
  "avg_per_week_prior_4": 43.5,
- "current_streak_days": 0,
+ "current_streak_days": 1,
  "top_repos_7d": [
   [
    "kursu",
-   3
+   4
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   6
+   7
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 70,
+ "commits_between_22_and_05_pct": 64,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 291,
-  "totalPullRequestContributions": 8,
-  "totalIssueContributions": 3,
+  "totalCommitContributions": 292,
+  "totalPullRequestContributions": 9,
+  "totalIssueContributions": 4,
   "totalPullRequestReviewContributions": 11,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
   "kursu: WBS-5.2: 3D debate stage and the site's new design language (#58)",
   "kursu: WBS-4.3: opponent gets the motion and its side, and its side is check…",
   "kursu: WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
