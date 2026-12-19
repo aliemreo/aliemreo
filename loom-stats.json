@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali builds a 3D debate stage and a streamed AI opponent for a debate practice site.",
-  "detail": "Python is now 100% of his last-30-day code, up from 73%, with 14 contributions in the past week."
+  "headline": "Builds a debate-opponent app with fine-tuned models and a 3D stage",
+  "detail": "Python is 100% of his last-30-day code, up from 73% the month before; 11 commits in the last 7 days against 26.8 per week prior."
  },
- "insight_date": "2026-12-19",
+ "insight_date": "2026-12-20",
  "hours_last_30d": [
   1,
   1,
@@ -104,13 +104,13 @@
    "language": "Python"
   }
  ],
- "last_7_days": 17,
- "avg_per_week_prior_4": 43.5,
+ "last_7_days": 11,
+ "avg_per_week_prior_4": 26.8,
  "current_streak_days": 1,
  "top_repos_7d": [
   [
    "kursu",
-   4
+   3
   ]
  ],
  "top_repos_30d": [
