@@ -36,8 +36,8 @@
   "at": "2026-12-19T14:58:31Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 321,
- "prs_and_reviews_12w": 20,
+ "contributions_12w": 323,
+ "prs_and_reviews_12w": 22,
  "language_share_12w_pct": {
   "Python": 85,
   "TypeScript": 15
@@ -100,13 +100,13 @@
   },
   {
    "start": "2026-12-14",
-   "total": 11,
+   "total": 13,
    "language": "Python"
   }
  ],
- "last_7_days": 11,
+ "last_7_days": 13,
  "avg_per_week_prior_4": 26.8,
- "current_streak_days": 1,
+ "current_streak_days": 2,
  "top_repos_7d": [
   [
    "kursu",
@@ -136,7 +136,7 @@
   "totalCommitContributions": 292,
   "totalPullRequestContributions": 9,
   "totalIssueContributions": 4,
-  "totalPullRequestReviewContributions": 11,
+  "totalPullRequestReviewContributions": 13,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
