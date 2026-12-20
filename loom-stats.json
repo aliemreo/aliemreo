@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Builds a debate-opponent app with fine-tuned models and a 3D stage",
-  "detail": "Python is 100% of his last-30-day code, up from 73% the month before; 11 commits in the last 7 days against 26.8 per week prior."
+  "headline": "Ali builds a debate practice app with a streamed AI opponent and study rooms.",
+  "detail": "Python is 100% of his last-30-day code, up from 73% the prior month; he has 19 contributions in the last 7 days."
  },
- "insight_date": "2026-12-20",
+ "insight_date": "2026-12-21",
  "hours_last_30d": [
   1,
   1,
@@ -25,29 +25,24 @@
   1,
   0,
   0,
-  0,
+  1,
   0,
   0,
   4
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
-  "at": "2026-12-19T14:58:31Z"
+  "message": "WBS-5.2: clearer metric history, topic picking, study room links and …",
+  "at": "2026-12-20T17:48:21Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 323,
- "prs_and_reviews_12w": 22,
+ "contributions_12w": 329,
+ "prs_and_reviews_12w": 25,
  "language_share_12w_pct": {
-  "Python": 85,
-  "TypeScript": 15
+  "Python": 86,
+  "TypeScript": 14
  },
  "weeks": [
-  {
-   "start": "2026-09-28",
-   "total": 0,
-   "language": null
-  },
   {
    "start": "2026-10-05",
    "total": 16,
@@ -100,23 +95,28 @@
   },
   {
    "start": "2026-12-14",
-   "total": 13,
+   "total": 19,
    "language": "Python"
+  },
+  {
+   "start": "2026-12-21",
+   "total": 0,
+   "language": null
   }
  ],
- "last_7_days": 13,
+ "last_7_days": 19,
  "avg_per_week_prior_4": 26.8,
  "current_streak_days": 2,
  "top_repos_7d": [
   [
    "kursu",
-   3
+   4
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   7
+   8
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 64,
+ "commits_between_22_and_05_pct": 58,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 292,
-  "totalPullRequestContributions": 9,
-  "totalIssueContributions": 4,
+  "totalCommitContributions": 293,
+  "totalPullRequestContributions": 12,
+  "totalIssueContributions": 6,
   "totalPullRequestReviewContributions": 13,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-5.2: clearer metric history, topic picking, study room links and …",
   "kursu: WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
   "kursu: WBS-5.2: 3D debate stage and the site's new design language (#58)",
   "kursu: WBS-4.3: opponent gets the motion and its side, and its side is check…",
