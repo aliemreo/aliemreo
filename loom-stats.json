@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali builds a debate practice app with a streamed AI opponent and study rooms.",
-  "detail": "Python is 100% of his last-30-day code, up from 73% the prior month; he has 19 contributions in the last 7 days."
+  "headline": "Ali is building kursu's debate stage: streamed opponent replies, tours and study rooms",
+  "detail": "Python is now 100% of his last-30-day languages, up from 73%, and 54% of commits land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-21",
+ "insight_date": "2026-12-22",
  "hours_last_30d": [
   1,
   1,
@@ -26,18 +26,18 @@
   0,
   0,
   1,
-  0,
+  1,
   0,
   4
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-5.2: clearer metric history, topic picking, study room links and …",
-  "at": "2026-12-20T17:48:21Z"
+  "message": "WBS-5.2: first-run onboarding: site tour, stage tour and page hints (…",
+  "at": "2026-12-21T18:09:31Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 329,
- "prs_and_reviews_12w": 25,
+ "contributions_12w": 331,
+ "prs_and_reviews_12w": 26,
  "language_share_12w_pct": {
   "Python": 86,
   "TypeScript": 14
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-21",
-   "total": 0,
-   "language": null
+   "total": 2,
+   "language": "Python"
   }
  ],
  "last_7_days": 19,
- "avg_per_week_prior_4": 26.8,
- "current_streak_days": 2,
+ "avg_per_week_prior_4": 27.2,
+ "current_streak_days": 3,
  "top_repos_7d": [
   [
    "kursu",
-   4
+   5
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   8
+   9
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 58,
- "busiest_weekday": "Thursday",
+ "commits_between_22_and_05_pct": 54,
+ "busiest_weekday": "Monday",
  "totals_12w": {
-  "totalCommitContributions": 293,
+  "totalCommitContributions": 294,
   "totalPullRequestContributions": 12,
   "totalIssueContributions": 6,
-  "totalPullRequestReviewContributions": 13,
+  "totalPullRequestReviewContributions": 14,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-5.2: first-run onboarding: site tour, stage tour and page hints (…",
   "kursu: WBS-5.2: clearer metric history, topic picking, study room links and …",
   "kursu: WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
   "kursu: WBS-5.2: 3D debate stage and the site's new design language (#58)",
