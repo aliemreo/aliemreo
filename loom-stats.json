@@ -25,22 +25,22 @@
   1,
   0,
   0,
-  1,
+  2,
   1,
   0,
   4
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-5.2: first-run onboarding: site tour, stage tour and page hints (…",
-  "at": "2026-12-21T18:09:31Z"
+  "message": "WBS-6.2: admin page as a monitoring dashboard, thinner footer (#77)",
+  "at": "2026-12-23T17:39:31Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 331,
- "prs_and_reviews_12w": 26,
+ "contributions_12w": 334,
+ "prs_and_reviews_12w": 28,
  "language_share_12w_pct": {
-  "Python": 86,
-  "TypeScript": 14
+  "Python": 87,
+  "TypeScript": 13
  },
  "weeks": [
   {
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-21",
-   "total": 2,
+   "total": 5,
    "language": "Python"
   }
  ],
- "last_7_days": 18,
+ "last_7_days": 21,
  "avg_per_week_prior_4": 27.5,
- "current_streak_days": 0,
+ "current_streak_days": 1,
  "top_repos_7d": [
   [
    "kursu",
-   5
+   6
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   9
+   10
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 54,
+ "commits_between_22_and_05_pct": 50,
  "busiest_weekday": "Monday",
  "totals_12w": {
-  "totalCommitContributions": 294,
-  "totalPullRequestContributions": 12,
+  "totalCommitContributions": 295,
+  "totalPullRequestContributions": 13,
   "totalIssueContributions": 6,
-  "totalPullRequestReviewContributions": 14,
+  "totalPullRequestReviewContributions": 15,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-6.2: admin page as a monitoring dashboard, thinner footer (#77)",
   "kursu: WBS-5.2: first-run onboarding: site tour, stage tour and page hints (…",
   "kursu: WBS-5.2: clearer metric history, topic picking, study room links and …",
   "kursu: WBS-6.1: bounded model calls, login fixes found by load tests (contra…",
