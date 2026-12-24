@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is mostly working in kursu this week.",
-  "detail": "18 contributions in the last 7 days, 35% below his recent weekly average."
+  "headline": "Builds kursu's debate opponent, onboarding tours and admin dashboard",
+  "detail": "Python is 100% of his last-30-day code, up from 73% the month before; he logged 16 contributions in the last 7 days."
  },
- "insight_date": "2026-12-23",
+ "insight_date": "2026-12-24",
  "hours_last_30d": [
   1,
   1,
@@ -104,13 +104,13 @@
    "language": "Python"
   }
  ],
- "last_7_days": 21,
- "avg_per_week_prior_4": 27.5,
+ "last_7_days": 16,
+ "avg_per_week_prior_4": 28.8,
  "current_streak_days": 1,
  "top_repos_7d": [
   [
    "kursu",
-   6
+   4
   ]
  ],
  "top_repos_30d": [
