@@ -20,7 +20,7 @@
   0,
   1,
   0,
-  1,
+  2,
   1,
   3,
   0,
@@ -32,15 +32,15 @@
  ],
  "last_commit": {
   "repo": "kursu",
-  "message": "WBS-4.2: food donation opens the study room on agriculture, where its…",
-  "at": "2026-12-24T20:25:00Z"
+  "message": "WBS-7.4, WBS-6.3: release documentation: v8 opponent, README for the …",
+  "at": "2026-12-25T12:40:36Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 345,
- "prs_and_reviews_12w": 33,
+ "contributions_12w": 347,
+ "prs_and_reviews_12w": 34,
  "language_share_12w_pct": {
-  "Python": 88,
-  "TypeScript": 12
+  "Python": 89,
+  "TypeScript": 11
  },
  "weeks": [
   {
@@ -100,23 +100,23 @@
   },
   {
    "start": "2026-12-21",
-   "total": 16,
+   "total": 18,
    "language": "Python"
   }
  ],
- "last_7_days": 27,
+ "last_7_days": 29,
  "avg_per_week_prior_4": 28.8,
  "current_streak_days": 3,
  "top_repos_7d": [
   [
    "kursu",
-   8
+   9
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
-   14
+   15
   ],
   [
    "g1-throwing",
@@ -130,16 +130,17 @@
   "Python": 73,
   "TypeScript": 27
  },
- "commits_between_22_and_05_pct": 44,
+ "commits_between_22_and_05_pct": 42,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 299,
-  "totalPullRequestContributions": 17,
+  "totalCommitContributions": 300,
+  "totalPullRequestContributions": 18,
   "totalIssueContributions": 8,
   "totalPullRequestReviewContributions": 16,
   "restrictedContributionsCount": 0
  },
  "recent_commit_headlines": [
+  "kursu: WBS-7.4, WBS-6.3: release documentation: v8 opponent, README for the …",
   "kursu: WBS-4.2: food donation opens the study room on agriculture, where its…",
   "kursu: WBS-5.2: \"Oyuna dön\" stays above the site footer (#84)",
   "kursu: WBS-5.2: tour card placed by its measured height, so it stays on scre…",
