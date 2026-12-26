@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Builds a debate app with a 3D stage, onboarding tour, and cited study room",
-  "detail": "Python is 100% of his last-30-day code, up from 73% the month before, as TypeScript work drops off."
+  "headline": "Ali builds a 3D debate stage with a streamed AI opponent and study room.",
+  "detail": "All 30-day commits are Python, up from 71% the prior month as TypeScript dropped to zero; 42% land between 22:00 and 05:00."
  },
- "insight_date": "2026-12-25",
+ "insight_date": "2026-12-26",
  "hours_last_30d": [
   1,
   1,
@@ -104,13 +104,13 @@
    "language": "Python"
   }
  ],
- "last_7_days": 29,
- "avg_per_week_prior_4": 28.8,
+ "last_7_days": 26,
+ "avg_per_week_prior_4": 29.5,
  "current_streak_days": 3,
  "top_repos_7d": [
   [
    "kursu",
-   9
+   8
   ]
  ],
  "top_repos_30d": [
@@ -127,8 +127,8 @@
   "Python": 100
  },
  "languages_prior_30d_pct": {
-  "Python": 73,
-  "TypeScript": 27
+  "Python": 71,
+  "TypeScript": 29
  },
  "commits_between_22_and_05_pct": 42,
  "busiest_weekday": "Thursday",
