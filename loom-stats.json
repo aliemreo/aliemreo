@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Ali is building a 3D debate stage with a streamed AI opponent and study room.",
-  "detail": "Python is now 100% of his last-30-day code, up from 71% the month before; 28 contributions in the last 7 days."
+  "headline": "Ali builds a 3D debate stage with a fine-tuned opponent and study room.",
+  "detail": "101 contributions in the last 7 days, up from a 31.8 weekly average over the prior four weeks."
  },
- "insight_date": "2026-12-27",
+ "insight_date": "2026-12-28",
  "hours_last_30d": [
   1,
   1,
@@ -36,18 +36,13 @@
   "at": "2026-12-25T12:40:36Z"
  },
  "repos_touched_30d": 2,
- "contributions_12w": 422,
+ "contributions_12w": 416,
  "prs_and_reviews_12w": 34,
  "language_share_12w_pct": {
   "Python": 89,
   "TypeScript": 11
  },
  "weeks": [
-  {
-   "start": "2026-10-05",
-   "total": 16,
-   "language": null
-  },
   {
    "start": "2026-10-12",
    "total": 3,
@@ -100,17 +95,22 @@
   },
   {
    "start": "2026-12-21",
-   "total": 93,
+   "total": 101,
    "language": "Python"
+  },
+  {
+   "start": "2026-12-28",
+   "total": 2,
+   "language": null
   }
  ],
- "last_7_days": 93,
- "avg_per_week_prior_4": 31.2,
- "current_streak_days": 5,
+ "last_7_days": 101,
+ "avg_per_week_prior_4": 31.8,
+ "current_streak_days": 6,
  "top_repos_7d": [
   [
    "kursu",
-   7
+   6
   ]
  ],
  "top_repos_30d": [
@@ -127,13 +127,13 @@
   "Python": 100
  },
  "languages_prior_30d_pct": {
-  "Python": 71,
-  "TypeScript": 29
+  "Python": 69,
+  "TypeScript": 31
  },
  "commits_between_22_and_05_pct": 42,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 374,
+  "totalCommitContributions": 370,
   "totalPullRequestContributions": 18,
   "totalIssueContributions": 8,
   "totalPullRequestReviewContributions": 16,
