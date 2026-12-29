@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Builds a debate app with a 3D stage, streamed AI opponent, and cited study room",
-  "detail": "131 contributions in the last 7 days, up from a 27.8 weekly average over the prior four weeks; Python is now 100% of his code."
+  "headline": "Building a 3D debate stage with a streamed AI opponent and cited study-room answers",
+  "detail": "All 15 commits in the last 30 days went to kursu, up from 24% TypeScript to 100% Python, with 143 contributions in the last 7 days."
  },
- "insight_date": "2026-12-29",
+ "insight_date": "2026-12-30",
  "hours_last_30d": [
   1,
   1,
@@ -35,8 +35,8 @@
   "message": "WBS-7.4, WBS-6.3: release documentation: v8 opponent, README for the …",
   "at": "2026-12-25T12:40:36Z"
  },
- "repos_touched_30d": 2,
- "contributions_12w": 454,
+ "repos_touched_30d": 1,
+ "contributions_12w": 461,
  "prs_and_reviews_12w": 34,
  "language_share_12w_pct": {
   "Python": 89,
@@ -100,40 +100,36 @@
   },
   {
    "start": "2026-12-28",
-   "total": 40,
+   "total": 47,
    "language": null
   }
  ],
- "last_7_days": 139,
- "avg_per_week_prior_4": 27.8,
+ "last_7_days": 143,
+ "avg_per_week_prior_4": 22.8,
  "current_streak_days": 7,
  "top_repos_7d": [
   [
    "kursu",
-   6
+   5
   ]
  ],
  "top_repos_30d": [
   [
    "kursu",
    15
-  ],
-  [
-   "g1-throwing",
-   4
   ]
  ],
  "languages_last_30d_pct": {
   "Python": 100
  },
  "languages_prior_30d_pct": {
-  "Python": 69,
-  "TypeScript": 31
+  "Python": 76,
+  "TypeScript": 24
  },
  "commits_between_22_and_05_pct": 42,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 408,
+  "totalCommitContributions": 413,
   "totalPullRequestContributions": 18,
   "totalIssueContributions": 8,
   "totalPullRequestReviewContributions": 16,
