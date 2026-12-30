@@ -1,9 +1,9 @@
 {
  "insight": {
-  "headline": "Building a 3D debate stage with a streamed AI opponent and cited study-room answers",
-  "detail": "All 15 commits in the last 30 days went to kursu, up from 24% TypeScript to 100% Python, with 143 contributions in the last 7 days."
+  "headline": "Ali is building a 3D debate stage with a streamed AI opponent and study room.",
+  "detail": "Python is now 100% of his last-30-day code, up from 76% the prior month, with 161 contributions in the last 7 days."
  },
- "insight_date": "2026-12-30",
+ "insight_date": "2026-12-31",
  "hours_last_30d": [
   1,
   1,
@@ -28,7 +28,7 @@
   2,
   1,
   0,
-  5
+  1
  ],
  "last_commit": {
   "repo": "kursu",
@@ -36,7 +36,7 @@
   "at": "2026-12-25T12:40:36Z"
  },
  "repos_touched_30d": 1,
- "contributions_12w": 470,
+ "contributions_12w": 489,
  "prs_and_reviews_12w": 34,
  "language_share_12w_pct": {
   "Python": 89,
@@ -100,17 +100,17 @@
   },
   {
    "start": "2026-12-28",
-   "total": 56,
+   "total": 75,
    "language": null
   }
  ],
- "last_7_days": 152,
- "avg_per_week_prior_4": 22.8,
+ "last_7_days": 161,
+ "avg_per_week_prior_4": 14.2,
  "current_streak_days": 8,
  "top_repos_7d": [
   [
    "kursu",
-   5
+   1
   ]
  ],
  "top_repos_30d": [
@@ -126,10 +126,10 @@
   "Python": 76,
   "TypeScript": 24
  },
- "commits_between_22_and_05_pct": 42,
+ "commits_between_22_and_05_pct": 27,
  "busiest_weekday": "Thursday",
  "totals_12w": {
-  "totalCommitContributions": 422,
+  "totalCommitContributions": 441,
   "totalPullRequestContributions": 18,
   "totalIssueContributions": 8,
   "totalPullRequestReviewContributions": 16,
@@ -150,10 +150,6 @@
   "kursu: WBS-4.2: Çalışma Salonu, ParlaMint study room with cited answers (con…",
   "kursu: WBS-4.3: v8 opponent on an OpenAI-compatible server, streamed replies…",
   "kursu: finetune: add v3-v5 iterations, chat check and demo UI (#27)",
-  "kursu: finetune: add opponent fine-tuning baseline and ADR 0008 (#25)",
-  "g1-throwing: Delete “Untitled1_ipynb”的副本.ipynb",
-  "g1-throwing: Add files via upload",
-  "g1-throwing: Add files via upload",
-  "g1-throwing: Add details.md documentation file"
+  "kursu: finetune: add opponent fine-tuning baseline and ADR 0008 (#25)"
  ]
 }
